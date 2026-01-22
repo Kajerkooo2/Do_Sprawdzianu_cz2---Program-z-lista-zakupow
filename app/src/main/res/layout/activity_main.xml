@@ -9,33 +9,50 @@
     android:orientation="vertical"
     android:padding="16dp">
 
-    <!-- Tytuł listy -->
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="LISTA ZAKUPOW"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:layout_gravity="center_horizontal"
-        android:layout_marginBottom="16dp" />
-
-    <!-- EditText dla produktu -->
-    <EditText
-        android:id="@+id/editTextProdukt"
+    <!-- Kontener górny: Pola po lewej, przycisk po prawej -->
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="48dp"
-        android:hint="Produkt"
-        android:inputType="text" />
-
-    <!-- Przycisk Dodaj -->
-    <Button
-        android:id="@+id/buttonDodaj"
-        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Dodaj"
-        android:layout_gravity="center_horizontal"
-        android:layout_marginTop="8dp"
-        android:layout_marginBottom="16dp" />
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <!-- Kontener na pola wprowadzania (pionowy) -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/editTextNazwa"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Nazwa"
+                android:inputType="text" />
+
+            <EditText
+                android:id="@+id/editTextCena"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Cena"
+                android:inputType="numberDecimal" />
+
+            <EditText
+                android:id="@+id/editTextKategoria"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Kategoria"
+                android:inputType="text" />
+        </LinearLayout>
+
+        <!-- Przycisk Dodaj obok pól -->
+        <Button
+            android:id="@+id/buttonDodaj"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="8dp"
+            android:text="DODAJ" />
+    </LinearLayout>
 
     <!-- ListView na produkty -->
     <ListView
@@ -45,5 +62,26 @@
         android:layout_weight="1"
         android:divider="#CCCCCC"
         android:dividerHeight="1dp" />
+
+    <!-- Kontener na spinner i przycisk Wypisz (poziomy) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp">
+
+        <Spinner
+            android:id="@+id/spinnerKategorie"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/buttonWypisz"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Wypisz"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
 
 </LinearLayout>
