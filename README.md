@@ -1,6 +1,6 @@
 LinearLayout:
 android:orientation="vertical|horizontal": Określa kierunek układania dzieci (pionowo lub poziomo). Używany do kontenera przycisku i EditTextów.
-android:layout_width="match_parent|wrap_content": Szerokość – dopasuj do rodzica lub owijaj zawartość.
+android:layout_width="match_parent|wrap_content": Szerokość – dopasuj do rodzica lub owijaj zawartość..
 android:layout_height="match_parent|wrap_content": Analogicznie dla wysokości.
 android:gravity="center_vertical|center_horizontal|center": Wyrównanie dzieci wewnątrz layoutu (np. centrowanie przycisku).
 android:layout_weight="1": Rozdziela przestrzeń proporcjonalnie (użyty dla EditTextów po prawej).
